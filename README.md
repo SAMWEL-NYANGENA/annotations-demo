@@ -15,6 +15,9 @@ Both tools allow exporting annotations in multiple formats (YOLO, COCO, Pascal V
 ---
 
 ##  Demos
+I annotated a small portion of the dataset, trained a model to help annotate the rest, and then corrected its mistakes in a loop. This saves time and money.  
+Annotations can be exported in multiple formats (COCO, YOLO, Pascal VOC, etc.).
+
 ### CVAT Annotation (Bounding Boxes / Polygons)
 ![CVAT Demo](cvat_annotations.gif)
 
