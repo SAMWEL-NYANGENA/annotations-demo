@@ -16,10 +16,10 @@ Both tools allow exporting annotations in multiple formats (YOLO, COCO, Pascal V
 
 ##  Demos
 ### CVAT Annotation (Bounding Boxes / Polygons)
-![CVAT Demo](demos/cvat_annotations.gif)
+![CVAT Demo](cvat_annotations.gif)
 
 ### LabelMe Annotation (Segmentation Masks)
-![LabelMe Demo](demos/labelme_annotations.gif)
+![LabelMe Demo](labelme_annotations.gif)
 
 ---
 
